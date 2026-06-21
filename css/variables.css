@@ -1,0 +1,60 @@
+:root {
+  /* Color Palette */
+  --bg-primary: #fbf9f4;       /* Cream/off-white background */
+  --bg-secondary: #ffffff;     /* Card background / content area */
+  --text-primary: #2a2119;     /* Dark espresso text */
+  --text-secondary: #6d6259;   /* Warm taupe text */
+  --text-light: #9c948d;       /* Muted warm gray text */
+  --color-accent: #853829;     /* Reddish-brown accent (primary buttons/links) */
+  --color-accent-hover: #6c2c20; /* Hover state for accent */
+  --color-accent-light: #f5eae7; /* Light accent tint */
+  --color-gold: #c2903c;       /* Gold/Mustard (bestseller badge, main highlights) */
+  --color-gold-hover: #a5772d; /* Gold hover state */
+  --color-gold-light: #f7eedb; /* Gold light badge background */
+  --border-color: #e9e5db;     /* Light warm gray border */
+  --border-color-hover: #d2cbbd; /* Hover state for borders */
+  --footer-bg: #221b16;       /* Dark espresso brown footer background */
+  --footer-text: #e8e4d9;     /* Light cream footer text */
+  
+  /* Category/Genre Specific Book Cover Colors */
+  --color-genre-fiction: #8c4e40;
+  --color-genre-mystery: #5b6e92;
+  --color-genre-scifi: #4c7a82;
+  --color-genre-poetry: #854d65;
+  --color-genre-children: #c18f3a;
+  --color-genre-nonfiction: #6d6180;
+  --color-genre-biography: #547c66; 
+
+  /* Typography */
+  --font-serif: "Playfair Display", "Lora", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem; 
+  --spacing-sm: 0.5rem;  
+  --spacing-md: 1rem;   
+  --spacing-lg: 1.5rem; 
+  --spacing-xl: 2.5rem; 
+  --spacing-xxl: 4rem;   
+
+  /* Layout Widths */
+  --container-max-width: 1200px;
+  
+  /* Border Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(42, 33, 25, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(42, 33, 25, 0.08), 0 2px 4px -1px rgba(42, 33, 25, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(42, 33, 25, 0.1), 0 4px 6px -2px rgba(42, 33, 25, 0.05);
+  --shadow-cover: 2px 4px 10px rgba(0, 0, 0, 0.15), inset -3px 0 6px rgba(0, 0, 0, 0.1), inset 3px 0 6px rgba(255, 255, 255, 0.1);
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
